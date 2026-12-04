@@ -5,24 +5,28 @@ weekday = int(input())
 hour = int(input())
 member = int(input())
 # 2) 운영 시간과 요금에 맞는 결과를 정해 보세요.
-if weekday == range(0,6):
+if 1 <= weekday <= 5 :
   if 9 <= hour <= 20:
     if member == 1 and hour < 12:
-      print("요금: 7000")
+      print("요금: 7000원")
+    elif member == 1 and hour >= 12:
+      print("요금: 8000원")
     elif member == 0 and hour < 12:
-      print("요금: 9000")
-    else:
-      print("요금: 10000")
+      print("요금: 9000원")
+    elif member == 0 and hour >= 12:
+      print("요금: 10000원")
   else:
     print("운영 종료")
 else:
-  if 10 <= hour <= 20:
+  if 10 <= hour <= 17:
     if member == 1 and hour < 12:
-      print("요금: 9000")
+      print("요금: 9000원")
+    elif member == 1 and hour >= 12:
+      print("요금: 10000원")
     elif member == 0 and hour < 12:
-      print("요금: 11000")
-    else:
-      print("요금: 12000")
+      print("요금: 11000원")
+    elif member ==0 and hour >= 12:
+      print("요금: 12000원")
   else:
     print("운영 종료")
       
